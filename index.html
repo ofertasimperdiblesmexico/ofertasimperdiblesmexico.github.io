@@ -36,16 +36,17 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; min-height: 100%; }
   body {
     min-height: 100vh;
-    font-family: "Roboto Slab", Georgia, serif;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
     color: #1a1a1a;
     background: #f0a642;
+    -webkit-font-smoothing: antialiased;
   }
   /* Fondo degradado en movimiento */
   body::before {
@@ -66,94 +67,96 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
   .wrap {
     max-width: 460px;
     margin: 0 auto;
-    padding: 28px 20px 36px;
+    padding: 26px 18px 36px;
   }
 
   /* Encabezado: logo + nombre + verificado */
   .perfil {
     display: flex;
     align-items: center;
-    gap: 14px;
-    margin-bottom: 28px;
+    gap: 12px;
+    margin-bottom: 26px;
   }
   .perfil-logo {
-    width: 66px;
-    height: 66px;
+    width: 60px;
+    height: 60px;
     flex: none;
     border-radius: 50%;
     background: #fff;
-    border: 3px solid #fff;
-    box-shadow: 0 6px 18px rgba(120, 50, 10, .28);
+    box-shadow: 0 6px 16px rgba(120, 50, 10, .28);
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
   }
-  .perfil-logo img { width: 46px; height: auto; display: block; }
+  .perfil-logo img { width: 42px; height: auto; display: block; }
   .perfil-nombre {
-    font-size: 23px;
+    font-size: 19px;
     font-weight: 800;
     line-height: 1.15;
+    letter-spacing: -.3px;
     margin: 0;
   }
+  .sin-corte { white-space: nowrap; }
   .verificado {
     display: inline-block;
-    width: 22px;
-    height: 22px;
+    width: 21px;
+    height: 21px;
     vertical-align: -3px;
-    margin-left: 4px;
+    margin-left: 5px;
   }
 
   /* Titular */
   h1 {
-    font-size: 31px;
+    font-size: 38px;
     font-weight: 800;
-    line-height: 1.12;
-    margin: 0 0 12px;
-    letter-spacing: -.3px;
+    line-height: 1.04;
+    letter-spacing: -1.2px;
+    margin: 0 0 14px;
   }
-  h1 .acento { color: #7a1f05; }
+  h1 .acento {
+    display: block;
+    color: #fff;
+    text-shadow: 0 2px 0 rgba(140, 45, 10, .35), 0 6px 18px rgba(140, 45, 10, .25);
+  }
   .sub {
-    font-size: 17px;
-    font-weight: 500;
-    line-height: 1.4;
-    margin: 0 0 28px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0 0 26px;
   }
 
-  /* Botones premium */
-  .links { display: flex; flex-direction: column; gap: 20px; }
+  /* Botones */
+  .links { display: flex; flex-direction: column; gap: 22px; }
   .cta {
     position: relative;
     display: flex;
     align-items: center;
     gap: 16px;
-    padding: 20px 52px 20px 20px;
-    color: #fff;
+    padding: 22px 20px;
     text-decoration: none;
-    border-radius: 24px;
+    border-radius: 28px;
     overflow: hidden;
-    transition: transform .12s ease, box-shadow .12s ease;
+    transition: transform .12s ease;
     -webkit-tap-highlight-color: transparent;
   }
   .cta.wa {
-    background: linear-gradient(160deg, #2ed872 0%, #1fb85c 45%, #0f8a45 100%);
-    border: 1px solid #0b6e37;
+    color: #053b1c;
+    background: linear-gradient(170deg, #6cf09b 0%, #3ddc76 45%, #22c25d 100%);
     box-shadow:
-      inset 0 1px 0 rgba(255,255,255,.45),
-      inset 0 -3px 0 rgba(0,0,0,.12),
-      0 10px 24px rgba(15, 110, 55, .38),
-      0 2px 4px rgba(0,0,0,.15);
+      inset 0 2px 0 rgba(255,255,255,.55),
+      inset 0 -4px 0 rgba(0,60,25,.18),
+      0 14px 30px rgba(20, 140, 65, .45);
   }
   .cta.tg {
-    background: linear-gradient(160deg, #45b8ec 0%, #2a9bd8 45%, #1673b4 100%);
-    border: 1px solid #125f96;
+    color: #062c4a;
+    background: linear-gradient(170deg, #8fd6fb 0%, #55bdf2 45%, #2ea2e4 100%);
     box-shadow:
-      inset 0 1px 0 rgba(255,255,255,.45),
-      inset 0 -3px 0 rgba(0,0,0,.12),
-      0 10px 24px rgba(20, 90, 150, .38),
-      0 2px 4px rgba(0,0,0,.15);
+      inset 0 2px 0 rgba(255,255,255,.55),
+      inset 0 -4px 0 rgba(0,40,80,.18),
+      0 14px 30px rgba(25, 110, 180, .4);
   }
-  .cta:active { transform: translateY(2px) scale(.99); }
+  .cta:active { transform: translateY(2px) scale(.985); }
 
   /* Brillo que cruza el botón cada tanto */
   .brillo {
@@ -162,7 +165,7 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
     bottom: 0;
     left: -60%;
     width: 45%;
-    background: linear-gradient(100deg, transparent, rgba(255,255,255,.28), transparent);
+    background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent);
     transform: skewX(-18deg);
     animation: brillo 4.5s ease-in-out infinite;
     pointer-events: none;
@@ -175,41 +178,29 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
 
   .cta-icono {
     position: relative;
-    width: 60px;
-    height: 60px;
+    width: 64px;
+    height: 64px;
     flex: none;
     border-radius: 50%;
     background: #fff;
-    box-shadow: 0 4px 10px rgba(0,0,0,.2), inset 0 -2px 0 rgba(0,0,0,.06);
+    box-shadow: 0 5px 12px rgba(0,0,0,.18);
     display: flex;
     align-items: center;
     justify-content: center;
   }
-  .cta-icono svg { width: 34px; height: 34px; }
-  .cta-texto { position: relative; display: flex; flex-direction: column; text-align: left; }
+  .cta-icono svg { width: 38px; height: 38px; }
+  .cta-texto { position: relative; display: flex; flex-direction: column; text-align: left; min-width: 0; }
   .cta-grande {
-    font-size: 36px;
+    font-size: 50px;
     font-weight: 800;
-    line-height: 1;
-    letter-spacing: 1px;
-    text-shadow: 0 2px 3px rgba(0,0,0,.22);
+    line-height: .95;
+    letter-spacing: -1.5px;
   }
   .cta-chico {
-    font-size: 15px;
-    font-weight: 500;
-    line-height: 1.25;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.2;
     margin-top: 6px;
-    color: rgba(255,255,255,.95);
-    text-shadow: 0 1px 2px rgba(0,0,0,.2);
-  }
-  .flecha {
-    position: absolute;
-    right: 18px;
-    top: 50%;
-    width: 22px;
-    height: 22px;
-    transform: translateY(-50%);
-    opacity: .9;
   }
 
   /* Saltito del botón de WhatsApp */
@@ -227,66 +218,70 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
     content: "";
     position: absolute;
     inset: 0;
-    border-radius: 24px;
+    border-radius: 28px;
     pointer-events: none;
     animation: onda 2.4s ease-out infinite;
   }
   .wa-caja::after { animation-delay: 1.2s; }
   @keyframes onda {
-    0%   { box-shadow: 0 0 0 0 rgba(37, 211, 102, .55); }
+    0%   { box-shadow: 0 0 0 0 rgba(37, 211, 102, .6); }
     100% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
   }
 
   /* Tarjeta de ofertas pasadas */
   .pasadas {
-    margin-top: 34px;
+    margin-top: 36px;
     background: #fff;
-    border-radius: 24px;
-    padding: 20px 16px 16px;
-    box-shadow: 0 12px 30px rgba(120, 50, 10, .22);
+    border-radius: 26px;
+    padding: 20px 14px 14px;
+    box-shadow: 0 14px 34px rgba(120, 50, 10, .25);
   }
   .pasadas h2 {
-    font-size: 20px;
+    font-size: 21px;
     font-weight: 800;
-    margin: 0 0 14px 4px;
+    letter-spacing: -.4px;
+    margin: 0 0 14px 6px;
   }
   .oferta {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    background: #fbf3e8;
-    border-radius: 16px;
-    padding: 14px 16px;
+    background: #f5f1ec;
+    border-radius: 18px;
+    padding: 16px;
     margin-bottom: 10px;
   }
   .oferta:last-child { margin-bottom: 0; }
-  .oferta-nombre { font-size: 15.5px; font-weight: 700; line-height: 1.25; margin: 0; }
-  .oferta-estado { font-size: 13px; font-weight: 600; color: #d92d20; margin: 3px 0 0; }
+  .oferta-nombre { font-size: 16px; font-weight: 800; line-height: 1.25; margin: 0; }
+  .oferta-estado { font-size: 14px; font-weight: 700; color: #e0352b; margin: 4px 0 0; }
   .oferta-precio {
     flex: none;
-    font-size: 28px;
+    font-size: 32px;
     font-weight: 800;
-    color: #0f8a45;
-    letter-spacing: -.5px;
+    color: #16a34a;
+    letter-spacing: -1px;
   }
 
   .legal {
-    margin-top: 40px;
+    margin-top: 36px;
     text-align: center;
     font-size: 12.5px;
+    font-weight: 500;
     line-height: 1.5;
-    color: rgba(26,26,26,.82);
+    color: rgba(26,26,26,.8);
   }
-  .legal a { color: #1a1a1a; font-weight: 500; }
+  .legal a { color: #1a1a1a; font-weight: 700; }
 
-  /* Pantallas muy angostas */
-  @media (max-width: 360px) {
-    h1 { font-size: 26px; }
-    .perfil-nombre { font-size: 20px; }
-    .cta-grande { font-size: 31px; }
-    .cta-icono { width: 52px; height: 52px; }
-    .oferta-precio { font-size: 24px; }
+  /* Pantallas angostas (iPhone mini, Android chicos) */
+  @media (max-width: 370px) {
+    .perfil-nombre { font-size: 16.5px; }
+    h1 { font-size: 33px; }
+    .cta-grande { font-size: 42px; }
+    .cta-chico { font-size: 15.5px; }
+    .cta-icono { width: 54px; height: 54px; }
+    .cta-icono svg { width: 32px; height: 32px; }
+    .oferta-precio { font-size: 27px; }
   }
   @media (prefers-reduced-motion: reduce) {
     body::before, .wa-caja, .wa-caja::before, .wa-caja::after, .brillo { animation: none; }
@@ -298,10 +293,10 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
 
     <header class="perfil">
       <div class="perfil-logo"><img src="logo.png" alt=""></div>
-      <p class="perfil-nombre">Ofertas Imperdibles México<svg class="verificado" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1d9bf0" d="M22.5 12.5c0-1.58-.88-2.95-2.18-3.65.15-.44.23-.91.23-1.4 0-2.2-1.7-3.98-3.8-3.98-.47 0-.92.08-1.33.25C14.82 2.42 13.53 1.5 12 1.5s-2.81.92-3.42 2.22c-.41-.17-.86-.25-1.33-.25-2.1 0-3.8 1.78-3.8 3.98 0 .49.08.96.23 1.4C2.38 9.55 1.5 10.92 1.5 12.5c0 1.5.8 2.8 1.98 3.54-.02.15-.03.3-.03.46 0 2.2 1.7 3.98 3.8 3.98.47 0 .92-.09 1.33-.25.61 1.3 1.9 2.22 3.42 2.22s2.81-.92 3.42-2.22c.41.16.86.25 1.33.25 2.1 0 3.8-1.78 3.8-3.98 0-.16-.01-.31-.03-.46 1.18-.74 1.98-2.04 1.98-3.54z"/><path fill="#fff" d="M10.54 16.4 6.9 12.77l1.4-1.42 2.2 2.2 5.13-5.35 1.44 1.39z"/></svg></p>
+      <p class="perfil-nombre">Ofertas Imperdibles <span class="sin-corte">México<svg class="verificado" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1d9bf0" d="M22.5 12.5c0-1.58-.88-2.95-2.18-3.65.15-.44.23-.91.23-1.4 0-2.2-1.7-3.98-3.8-3.98-.47 0-.92.08-1.33.25C14.82 2.42 13.53 1.5 12 1.5s-2.81.92-3.42 2.22c-.41-.17-.86-.25-1.33-.25-2.1 0-3.8 1.78-3.8 3.98 0 .49.08.96.23 1.4C2.38 9.55 1.5 10.92 1.5 12.5c0 1.5.8 2.8 1.98 3.54-.02.15-.03.3-.03.46 0 2.2 1.7 3.98 3.8 3.98.47 0 .92-.09 1.33-.25.61 1.3 1.9 2.22 3.42 2.22s2.81-.92 3.42-2.22c.41.16.86.25 1.33.25 2.1 0 3.8-1.78 3.8-3.98 0-.16-.01-.31-.03-.46 1.18-.74 1.98-2.04 1.98-3.54z"/><path fill="#fff" d="M10.54 16.4 6.9 12.77l1.4-1.42 2.2 2.2 5.13-5.35 1.44 1.39z"/></svg></span></p>
     </header>
 
-    <h1>Las mejores ofertas <span class="acento">directo a tu celular</span></h1>
+    <h1>Las mejores ofertas<span class="acento">directo a tu celular</span></h1>
     <p class="sub">Te las mandamos por WhatsApp o Telegram. Gratis.</p>
 
     <nav class="links">
@@ -315,7 +310,6 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
             <span class="cta-grande">ÚNETE</span>
             <span class="cta-chico">al canal de ofertas en WhatsApp</span>
           </span>
-          <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
         </a>
       </div>
 
@@ -328,7 +322,6 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
           <span class="cta-grande">ÚNETE</span>
           <span class="cta-chico">al canal de ofertas en Telegram</span>
         </span>
-        <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
       </a>
     </nav>
 
@@ -337,10 +330,10 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
 
       <div class="oferta">
         <div>
-          <p class="oferta-nombre">Kit de 5 herramientas inalámbricas</p>
+          <p class="oferta-nombre">Suavitel Momentos Mágicos 4.8 L</p>
           <p class="oferta-estado">Agotado</p>
         </div>
-        <span class="oferta-precio">$2,157</span>
+        <span class="oferta-precio">$117</span>
       </div>
 
       <div class="oferta">
