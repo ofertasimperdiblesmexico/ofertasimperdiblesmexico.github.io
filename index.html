@@ -106,7 +106,7 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
 
   /* Titular */
   h1 {
-    font-size: 36px;
+    font-size: 31px;
     font-weight: 800;
     line-height: 1.12;
     margin: 0 0 12px;
@@ -237,6 +237,40 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
     100% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
   }
 
+  /* Tarjeta de ofertas pasadas */
+  .pasadas {
+    margin-top: 34px;
+    background: #fff;
+    border-radius: 24px;
+    padding: 20px 16px 16px;
+    box-shadow: 0 12px 30px rgba(120, 50, 10, .22);
+  }
+  .pasadas h2 {
+    font-size: 20px;
+    font-weight: 800;
+    margin: 0 0 14px 4px;
+  }
+  .oferta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #fbf3e8;
+    border-radius: 16px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+  }
+  .oferta:last-child { margin-bottom: 0; }
+  .oferta-nombre { font-size: 15.5px; font-weight: 700; line-height: 1.25; margin: 0; }
+  .oferta-estado { font-size: 13px; font-weight: 600; color: #d92d20; margin: 3px 0 0; }
+  .oferta-precio {
+    flex: none;
+    font-size: 28px;
+    font-weight: 800;
+    color: #0f8a45;
+    letter-spacing: -.5px;
+  }
+
   .legal {
     margin-top: 40px;
     text-align: center;
@@ -248,10 +282,11 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
 
   /* Pantallas muy angostas */
   @media (max-width: 360px) {
-    h1 { font-size: 31px; }
+    h1 { font-size: 26px; }
     .perfil-nombre { font-size: 20px; }
     .cta-grande { font-size: 31px; }
     .cta-icono { width: 52px; height: 52px; }
+    .oferta-precio { font-size: 24px; }
   }
   @media (prefers-reduced-motion: reduce) {
     body::before, .wa-caja, .wa-caja::before, .wa-caja::after, .brillo { animation: none; }
@@ -296,6 +331,35 @@ src="https://www.facebook.com/tr?id=826234806533281&ev=PageView&noscript=1"></no
         <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
       </a>
     </nav>
+
+    <section class="pasadas">
+      <h2>🔥 Ofertas que ya pasamos</h2>
+
+      <div class="oferta">
+        <div>
+          <p class="oferta-nombre">Kit de 5 herramientas inalámbricas</p>
+          <p class="oferta-estado">Agotado</p>
+        </div>
+        <span class="oferta-precio">$2,157</span>
+      </div>
+
+      <div class="oferta">
+        <div>
+          <p class="oferta-nombre">Crunchyroll Megafan 1 año</p>
+          <p class="oferta-estado">Agotadísimo</p>
+        </div>
+        <span class="oferta-precio">$299</span>
+      </div>
+
+      <div class="oferta">
+        <div>
+          <p class="oferta-nombre">Cargador Samsung 45W súper rápido</p>
+          <p class="oferta-estado">Voló</p>
+        </div>
+        <span class="oferta-precio">$122</span>
+      </div>
+
+    </section>
 
     <footer class="legal">
       Usamos cookies de Meta para medir las visitas y mejorar nuestros anuncios.
